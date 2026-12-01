@@ -5,7 +5,3 @@ import {
   "gmlewis/io",
   "moonbitlang/x/fs",
 }
-
-options(
-  "is-main": false,
-)
